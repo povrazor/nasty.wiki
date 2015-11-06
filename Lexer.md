@@ -37,10 +37,16 @@ No C++ style template operators (i.e. <>).
   * ends with ```AZaz``` (sometimes), whitespace, newline, line end, symbol, brace, dot (sometimes)
 * Starts with ```'```
   * To numbers. Must fit type assigned.
-    * ```'a'``` is 0x
-    * ```'MAGi'``` is 
+    * ```'a'``` is 97 (0x63)
+    * ```'MAGi'``` is 0x6947414D (M A G i: 0x4D,0x74,0x47,0x69 - little endian)
+* Starts with ```L'```
+  * Little Endian Encoded ```'```
+* Starts with ```B'```
+  * Big Endian Encoded ```'```
 * Starts with ```B"``` (base64)
+  * Base64 encoded binary data
 * Starts with ```T"``` (time)
+  * To number (time since epoch)
   * W3C Time format (subset of the ISO 8601 spec)
 * Starts with ```"``` (string)
   * UTF-8 (source code must be in ASCII format. Only strings and comments can contain UTF-8)
