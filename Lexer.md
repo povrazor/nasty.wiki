@@ -43,6 +43,10 @@
 * ```break_if```
 * ```continue```
 * ```continue_if```
+* ```do```
+* ```while```
+* ```for```
+* ```for_each```
 
 ## Tokens
 * Starts with AZaz
