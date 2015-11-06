@@ -18,18 +18,29 @@ No C++ style template operators (i.e. <>).
 * Starts with AZaz
   * any combination of AZaz09_
   * ends with whitespace, newline, line end, symbol, brace, dot
-* Starts with 09
-  * if 0
-    * if 0x or 0X (hex)
-      * any combination of 09afAF -- ```0xD3ADBEEF```
-    * if 0o or 0O (octal)
-      * any combination of 07 -- ```0o07724```
-    * if 0q or 0Q (quad)
-      * any combination of 03 -- ```0q03320```
-    * if 0b or 0B (binary)
+* Starts with ```09``` (numbers)
+  * if ```0``` (zero)
+    * if ```0x``` or ```0X``` (hex)
+      * any combination of ```09afAF``` -- ```0xD3ADBEEF```
+    * if ```0o``` or ```0O``` (octal)
+      * any combination of ```07``` -- ```0o07724```
+    * if ```0q``` or ```0Q``` (quad)
+      * any combination of ```03``` -- ```0q03320```
+    * if ```0b``` or ```0B``` (binary)
       * any combination of 01 -- ```0b11010010```
-    * if 0f or 0F (fixed point)
-      * any combination of 09. -- ```0f1024.5```
+    * if ```0f``` or ```0F``` (fixed point)
+      * any combination of ```09.``` -- ```0f1024.5``` (default is half the word size, configurable)
+    * if ```0e``` or ```0E``` (scientific notation?)
+      * dunno. Maybe some encoding that sets the explicit parts of a float (exponent, fraction)
   * else
-    * any combination of 09. -- ```3.145```
-  * ends with AZaz (sometimes), whitespace, newline, line end, symbol, brace, dot (sometimes)
+    * any combination of ```09.``` -- ```3.145```
+  * ends with ```AZaz``` (sometimes), whitespace, newline, line end, symbol, brace, dot (sometimes)
+* Starts with ```'```
+  * To numbers. Must fit type assigned.
+    * ```'a'``` is 0x
+    * ```'MAGi'``` is 
+* Starts with ```B"``` (base64)
+* Starts with ```T"``` (time)
+  * W3C Time format (subset of the ISO 8601 spec)
+* Starts with ```"``` (string)
+  * UTF-8
