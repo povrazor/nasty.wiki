@@ -198,6 +198,7 @@ The **strict** mode of each profile is tailored to what's common between the tar
 * something for HTTP requests and/or URI's.
 * something for asynchronous data (internet, but also CDROMs too technically)
 * something for data streams (larger data that is partially loaded, and partially thrown away)
+* something for views. I.e. subsets of an `array`, parts of a `binary`, etc.
 
 ## Flex, Strings, Arrays and Classes
 * Each of these types has a header.
