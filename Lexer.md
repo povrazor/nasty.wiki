@@ -22,7 +22,8 @@
   * ```function +(number lhs, number rhs) : number```
 * Operators can be complex
   * ```if ( a !! b ) c = a <?> b;```
-  * ```for_each( var as 10...20 ) printf(var);```
+  * ```for_each( var as 10..20 ) printf(var);```
+    * not sure if the range operator should be `..` or `...`
 * Operators can be strings
   * ```v = a DOT b;```
   * ```if (true) do_something();```
