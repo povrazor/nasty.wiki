@@ -33,7 +33,8 @@
   * ```f{return "death";}``` (implicit return type)
   * ```f{(number a, number b) return a+b;}``` 
 * alias (typedef)
-* if
+* if (branch)
+  * ```true ? a : b``` (expression shorthand)
 
 ## Tokens
 * Starts with AZaz
