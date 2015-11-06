@@ -111,7 +111,8 @@
 
 ## Types (maybe)
 * `flex` - flexible variable (can change types)
-  * A flex can be asked its type.
+  * when testing type equality, a `flex` could be anything. 0xFFFF typemask?
+  * A flex can be asked its type. Type will be at Address-WordSizeInBytes. 
 * `null`
 * `function`
 * `number` - System appropriate signed number type (s32,s64,etc). An alias.
@@ -127,3 +128,18 @@
 * `vec1b, vec2b, vec3b, vec4b` - signed byte vector (8)
 * `vec1l, vec2l, vec3l, vec4l` - signed long integer vector (64)
 * `vec1ui-vec4ui, vec1us-vec4us, vec1ub-vec4ub, vec1ul-vec4ul` - unsigned
+
+## Flex, Strings, Arrays and Objects
+* Each of these types has a header.
+* By default, each element of a header is padded to the word boundary. Elements are optional, as in many cases they can be inferred.
+  * InstanceOf or Size, Type, **Data**
+    * **Data** is the data itself. Pointers point to here.
+    * **Type** is the type 
+    * **Size** if a String, Array, Binary, or Flex
+    * **InstanceOf** if an Object. It's a pointer (or jump table entry) to something that represents the class this is an instance of (for polymorphism and RTTI).
+  * Practically, you will never have both Size and an InstanceOf pointer.
+  * Thus, the header by default is 8 bytes on a 32bit CPU, or 16 bytes on a 64bit CPU.
+* In `packed` mode, the data is packed together.
+  * **Type** takes up 8 bits
+  * **Size** or **InstanceOf** takes up the remaining space (24 bits, 56 bits, 8 or 16 bits depending on needs). This does mean the max size is now smaller. And if there's not enough address space, InstanecOf will use the jump-table entry instead of a direct pointer.
+  * Packed mode is only available when Compiled (ignored otherwise)
