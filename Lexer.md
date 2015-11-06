@@ -121,6 +121,7 @@
 * `u8, u16, u32, u64, u128, u256` - unsigned integers
 * `s8, s16, s32, s64, s128, s256` - signed integers
 * `f16, f32, f64, f128` - floating point types
+* (NOTE: all the '1' types are aliases for the scalar type)
 * `vec1, vec2, vec3, vec4` - float vector (32)
 * `vec1d, vec2d, vec3d, vec4d` - double vector (64)
 * `vec1i, vec2i, vec3i, vec4i` - signed integer vector (32)
