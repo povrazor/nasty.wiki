@@ -1,8 +1,8 @@
 **Nasty** is designed to be as flexible and fluid (i.e. hacky) as JavaScript, yet allow you to write high performance cycle predictable code, and fully utilize every feature of a processor (CPUs and GPUs). Have your cake and eat it too.
 
 Nasty code can be written in 2 modes:
-* **strict mode** - Portable mode. Code will run on all normal targets.
-* **filthy mode** - Platform specific mode.
+* **strict mode** - Portable mode. Code will run on all targets in the profile.
+* **filthy mode** - Target specific mode.
 
 You can freely switch modes by using the `use` keyword, or by creating blocks.
 
