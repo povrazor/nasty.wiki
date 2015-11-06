@@ -123,4 +123,4 @@
 * `vec1s, vec2s, vec3s, vec4s` - signed short vector (16)
 * `vec1b, vec2b, vec3b, vec4b` - signed byte vector (8)
 * `vec1l, vec2l, vec3l, vec4l` - signed long integer vector (64)
-* `vec1ui ... vec4ui, vec1us ... vec4us, vec1ub ... vec4ub, vec1ul ... vec4ul`
+* `vec1ui-vec4ui, vec1us-vec4us, vec1ub-vec4ub, vec1ul-vec4ul` - unsigned
