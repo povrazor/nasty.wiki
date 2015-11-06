@@ -128,6 +128,8 @@
 * `vec1b, vec2b, vec3b, vec4b` - signed byte vector (8)
 * `vec1l, vec2l, vec3l, vec4l` - signed long integer vector (64)
 * `vec1ui-vec4ui, vec1us-vec4us, vec1ub-vec4ub, vec1ul-vec4ul` - unsigned
+* `mat1, mat2, mat3, mat4` - floating point square matrix (32)
+* `mat1d, mat2d, mat3d, mat4d` - floating point square matrix (64)
 
 ## Flex, Strings, Arrays and Objects
 * Each of these types has a header.
