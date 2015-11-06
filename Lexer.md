@@ -17,7 +17,7 @@
 * Operators are implicit functions
   * ```a + b;```
   * ```+(a,b);```
-  * ```function +(number lhs, number rhs) : ```
+  * ```function +(number lhs, number rhs) : number```
 * Operators can be complex
   * ```if ( a !! b ) c = a <?> b;```
 * Operators can be strings
