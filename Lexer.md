@@ -109,8 +109,8 @@ The **strict** mode of each profile is tailored to what's common between the tar
 * `clone`
 * `require` - specifically require a dependency. Otherwise it's 
 * `include` - specifically include a file.
-* `embed_binary` - when compiled, embed an external binary file here, as a `binary`.
-* `embed_text` - when compiled, embed an external text file here, as a `string`.
+* `embed_binary` - when compiled, embed an external binary file as a `binary`, return a reference.
+* `embed_text` - when compiled, embed an external text file as a `string`, return a reference.
 
 ## Tokens
 * Starts with ```AZaz_```
