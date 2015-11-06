@@ -53,8 +53,8 @@
   * does ```each``` become a magic function too? (calls prior function on stack once per item in the ```each``` list?)
 
 ## Tokens
-* Starts with AZaz
-  * any combination of AZaz09_
+* Starts with ```AZaz_```
+  * any combination of ```AZaz09_```
   * ends with whitespace, newline, line end, symbol, brace, special
 * Starts with ```09``` (numbers)
   * if ```0``` (zero)
