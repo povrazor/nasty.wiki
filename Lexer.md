@@ -93,6 +93,12 @@
   * W3C Time format (subset of the ISO 8601 spec)
 * Starts with ```"``` (string)
   * UTF-8 (source code must be in ASCII format. Only strings and comments can contain UTF-8)
+* Starts with ```A"``` (string)
+  * ASCII encoded string (7bit)
+  * Will give error if UTF-8 Symbol is found within body
+* Starts with `E"` (string)
+  * Extended ASCII encoded string (8bit)
+  * Will convert valid UTF-8 Symbols, and give errors if invalid ones
 * Single dot (`.`) and Single colon (`:`) are distinct from `..` and `::`
   * Symbol operators can contain both characters
 * Comma (`,`) is the grouping operator. 
