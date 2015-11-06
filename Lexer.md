@@ -28,16 +28,16 @@
     * ```function if(null,expression,action)```
 
 ## Reserved Words
-* function (also a type)
+* ```function``` (also a type)
   * ```f{}``` (void function shorthand)
   * ```f{return "death";}``` (implicit return type)
   * ```f{(number a, number b) return a+b;}``` 
-* alias (similar to typedef and #define, but references a symbol)
+* ```alias``` (similar to typedef and #define, but references a symbol)
   * ```number Intensity = 10; alias b = Intensity;```
-* if (branch)
+* ```if``` (branch)
   * ```true ? a : b``` (expression shorthand)
-* return
-* return_if
+* ```return```
+* ```return_if```
   * ```return_if (true) 0;```
 
 ## Tokens
