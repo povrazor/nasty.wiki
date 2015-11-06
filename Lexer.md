@@ -37,17 +37,18 @@
 * ```if``` (branch)
   * ```true ? a : b``` (expression shorthand)
 * ```return```
-* ```return_if```
+* ```return_if``` (or maybe ```return if```)
   * ```return_if (true) 0;```
 * ```break```
   * ```break 2;``` (break 2 levels, instead of 1)
-* ```break_if```
+* ```break_if``` (or maybe ```break if```)
 * ```continue```
-* ```continue_if```
+* ```continue_if``` (or maybe ```continue if```)
+  * ```continue_if (a<b);```
 * ```do```
 * ```while```
 * ```for```
-* ```for_each```
+* ```for_each``` (or maybe ```for each```)
 
 ## Tokens
 * Starts with AZaz
