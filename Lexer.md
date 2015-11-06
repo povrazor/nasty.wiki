@@ -70,6 +70,8 @@ Because Nasty is all about righteous hacks, **filthy** mode is the default.
 * Advanced Bit Operations
   * Rotate `|>> <<|`
   * Saturate `>>| |<<`
+  * Swap `|<>|`
+* Be modern, support Shader and Compute GPU programming, yet also support neglected 8bit and 16bit CPUs
 
 ## Reserved Words
 * ```function``` (also a type)
