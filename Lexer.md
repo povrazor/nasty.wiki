@@ -1,10 +1,10 @@
-**Nasty** is designed to be as flexible and fluid as a language like JavaScript, yet be capable of writing high performance cycle predictable code, and fully utilizing every feature of a processor.
+**Nasty** is designed to be as flexible and fluid (i.e. hacky) as JavaScript, yet allow you to write high performance cycle predictable code, and fully utilize every feature of a processor (CPUs and GPUs). Have your cake and eat it too.
 
 Nasty code can be written in 2 modes:
-* **strict nasty** - Portable mode. 
-* **filthy nasty** - 
+* **strict mode** - Portable mode. Code will run on all normal targets.
+* **filthy mode** - Platform specific mode.
 
-Modes are selected 
+You can freely switch modes by using the `use` keyword, or by creating blocks.
 
 ```
 use strict;
@@ -16,6 +16,17 @@ function StrictFunction() {
 filthy {
     function FilthyFunction() {
         printf "this is filthy!!!";
+
+        if strict {
+            printf "this never happens";
+        }
+
+        if arm {
+            printf "hey, I'm on ARM";
+        }
+        else if intel {
+            printf "It's an Intel";
+        }
     }
 };
 
