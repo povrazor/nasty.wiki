@@ -53,7 +53,8 @@
 * ```for```
 * ```for_each``` (or maybe ```for each```)
   * ```for_each (var as "dogs","cats") printf(var+NEWLINE);```
-  * does ```each``` become a magic function too? (calls prior function on stack once per item in the ```each``` list?)
+    * does ```each``` become a magic function too? (calls prior function on stack once per item in the ```each``` list?)
+    * or is `each` itself the `for_each` command, and for is simply thrown away?
 
 ## Tokens
 * Starts with ```AZaz_```
