@@ -32,7 +32,8 @@
   * ```f{}``` (void function shorthand)
   * ```f{return "death";}``` (implicit return type)
   * ```f{(number a, number b) return a+b;}``` 
-* alias (typedef)
+* alias (similar to typedef and #define, but references a symbol)
+  * ```number Intensity = 10; alias b = Intensity;```
 * if (branch)
   * ```true ? a : b``` (expression shorthand)
 * return
