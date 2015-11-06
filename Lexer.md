@@ -107,6 +107,9 @@ The **strict** mode of each profile is tailored to what's common between the tar
     * does ```each``` become a magic function too? (calls prior function on stack once per item in the ```each``` list?)
     * or is `each` itself the `for_each` command, and for is simply thrown away?
 * `clone`
+* `require` - specifically require a dependency. Otherwise it's 
+* `include` - specifically include a file.
+* `incbin` - 
 
 ## Tokens
 * Starts with ```AZaz_```
@@ -184,11 +187,16 @@ The **strict** mode of each profile is tailored to what's common between the tar
 * `mat1d, mat2d, mat3d, mat4d` - floating point square matrix (64)
 * `thread`
 * `binary` - Raw Binary optimal type
+* `file` - a reference to a file
+* `directory` - a reference to a directory
 * `array, array_aos, array_soa` - Arrays, and how the data is packed (default = aos)
 * (NOTE: May need something for bit-planes)
 * (NOTE: May want to consider an aoa or sos as an optimization)
 * `class, instance` - rigid polymorphic behavior
 * `object` - key,value store
+* something for HTTP requests and/or URI's.
+* something for asynchronous data (internet, but also CDROMs too technically)
+* something for data streams (larger data that is partially loaded, and partially thrown away)
 
 ## Flex, Strings, Arrays and Classes
 * Each of these types has a header.
