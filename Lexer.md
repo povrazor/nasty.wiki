@@ -91,4 +91,5 @@
   * W3C Time format (subset of the ISO 8601 spec)
 * Starts with ```"``` (string)
   * UTF-8 (source code must be in ASCII format. Only strings and comments can contain UTF-8)
-* Single dot (`.`) and Single colon (`:`) are not the same thing as `..` or `::`
+* Single dot (`.`) and Single colon (`:`) are distinct from `..` and `::`
+  * Symbol operators can contain both characters
