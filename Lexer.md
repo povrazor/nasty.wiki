@@ -111,6 +111,9 @@
 
 ## Types (maybe)
 * `flex` - flexible variable (can change types)
+  * A flex can be asked its type.
+* `null`
+* `function`
 * `number` - System appropriate signed number type (s32,s64,etc). An alias.
 * `counter` - System appropriate unsigned size type (u32,u64,etc). An alias.
 * `real` - System appropriate floating point type (f32,f64,etc). An alias.
