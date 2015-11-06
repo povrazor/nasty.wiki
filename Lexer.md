@@ -35,7 +35,13 @@ function BackToStrict() { }
 
 Because Nasty is all about righteous hacks, **filthy** mode is the default.
 
-Nasty is designed to be extremely flexible. Some targets actually do not support **strict** mode, as they themselves are limited (either by the hardware or the language). For example, Shader code does not support strings. Also, any targets with native assembly output (6502, 65816, Z80) will emit errors when you try to use multiplication and division, as that hardware's does not support multiplication and division (library code for such operations can be used instead).
+Beyond the mode, Nasty targets fall in to one of 3 profiles:
+
+* **Normal** - Full language. Automatic type is the `Flex`
+* **Shader** - No strings, no Header types, no GC. Automatic type is the `Real`.
+* **Retro** - 8 and 16 bit words, packed, no multiplication and division, no floats, no GC. Automatic type is `s8`.
+
+The **strict** mode of each profile is tailored to what's common between the targets in that group. While snippets of code may be re-usable across profiles, it's typical to think of each as separate.
 
 ## Token Reference
 * AZ = upper case letters A to Z
