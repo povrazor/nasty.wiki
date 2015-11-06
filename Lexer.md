@@ -38,7 +38,7 @@ Because Nasty is all about righteous hacks, **filthy** mode is the default.
 Beyond the mode, Nasty targets fall in to one of 4 profiles:
 
 * **Normal** - Full language. Automatic type is the `flex`
-* **Script** - Lightweight language, simplified numeric types (number, counter, real). For string heavy jobs. Automatic type is the `flex` 
+* **Script** - Lightweight language, simplified numeric types (number, counter, real). Targets where string manipulation is more likely than heavy math. Automatic type is the `flex` 
 * **Shader** - No strings, no Header types, no GC. Automatic type is the `real`.
 * **Retro** - 8 and 16 bit words, packed, no multiplication and division, no floats, no GC. Automatic type is the `number`.
 
