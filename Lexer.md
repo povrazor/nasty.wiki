@@ -15,6 +15,7 @@
 ## Goals
 * No C++ style template operators (i.e. <>).
   * If there is a concept of templating, handle it differently.
+  * ```Array{number} MyType;```
 * Operators are implicit functions
   * ```a + b;```
   * ```+(a,b);```
