@@ -40,6 +40,7 @@
 * ```return_if```
   * ```return_if (true) 0;```
 * ```break```
+  * ```break 2;``` (break 2 levels, instead of 1)
 * ```break_if```
 * ```continue```
 * ```continue_if```
