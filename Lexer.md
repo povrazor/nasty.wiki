@@ -37,9 +37,9 @@ Because Nasty is all about righteous hacks, **filthy** mode is the default.
 
 Beyond the mode, Nasty targets fall in to one of 3 profiles:
 
-* **Normal** - Full language. Automatic type is the `Flex`
-* **Shader** - No strings, no Header types, no GC. Automatic type is the `Real`.
-* **Retro** - 8 and 16 bit words, packed, no multiplication and division, no floats, no GC. Automatic type is `s8`.
+* **Normal** - Full language. Automatic type is the `flex`
+* **Shader** - No strings, no Header types, no GC. Automatic type is the `real`.
+* **Retro** - 8 and 16 bit words, packed, no multiplication and division, no floats, no GC. Automatic type is the `number`.
 
 The **strict** mode of each profile is tailored to what's common between the targets in that group. While snippets of code may be re-usable across profiles, it's best to think of each profile as separate target.
 
