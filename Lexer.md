@@ -151,3 +151,4 @@
 * The Jump Table
   * An array of pointers to all parent classes.
   * Every class takes up (minimum) 1 word of space. They will be padded if you have no static members.
+  * therefor, each entry in the jump table will be unique.
