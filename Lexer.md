@@ -150,5 +150,6 @@
   * Packed is a **flag** set internally on every variable (bit 7), to know how to read the header.
 * The Jump Table
   * An array of pointers to all parent classes.
+  * On platforms without pointers, it's an array of references
   * Every class takes up (minimum) 1 word of space. They will be padded if you have no static members.
   * therefor, each entry in the jump table will be unique.
