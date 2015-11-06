@@ -35,8 +35,6 @@
 * alias (typedef)
 * if
 
-## Reserved
-
 ## Tokens
 * Starts with AZaz
   * any combination of AZaz09_
