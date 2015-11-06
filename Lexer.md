@@ -70,11 +70,11 @@
     * if ```0b``` or ```0B``` (binary)
       * any combination of 01 -- ```0b11010010```
     * if ```0f``` or ```0F``` (fixed point)
-      * any combination of ```09.``` -- ```0f1024.5``` (default is half the word size, configurable)
+      * any combination of ```09``` and one `.` -- ```0f1024.5``` (default is half the word size, configurable)
     * if ```0e``` or ```0E``` (scientific notation?)
       * dunno. Maybe some encoding that sets the explicit parts of a float (exponent, fraction)
   * else
-    * any combination of ```09.``` -- ```3.145```
+    * any combination of ```09``` and one `.` -- ```3.145```
   * ends with ```AZaz``` (sometimes), whitespace, newline, line end, symbol, brace, special (sometimes)
 * Starts with ```'```
   * To numbers. Must fit type assigned.
@@ -91,4 +91,4 @@
   * W3C Time format (subset of the ISO 8601 spec)
 * Starts with ```"``` (string)
   * UTF-8 (source code must be in ASCII format. Only strings and comments can contain UTF-8)
-* Single dot (.) and Single colon (:) are not the same thing as `..` or `::`
+* Single dot (`.`) and Single colon (`:`) are not the same thing as `..` or `::`
