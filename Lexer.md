@@ -43,4 +43,4 @@ No C++ style template operators (i.e. <>).
 * Starts with ```T"``` (time)
   * W3C Time format (subset of the ISO 8601 spec)
 * Starts with ```"``` (string)
-  * UTF-8
+  * UTF-8 (source code must be in ASCII format. Only strings and comments can contain UTF-8)
