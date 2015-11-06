@@ -109,7 +109,8 @@ The **strict** mode of each profile is tailored to what's common between the tar
 * `clone`
 * `require` - specifically require a dependency. Otherwise it's 
 * `include` - specifically include a file.
-* `incbin` - 
+* `incbin` - when compiled, embed an external binary file here, as a `binary`.
+* `inctext` - when compiled, embed an external text file here, as a `string`.
 
 ## Tokens
 * Starts with ```AZaz_```
