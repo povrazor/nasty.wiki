@@ -33,6 +33,8 @@ filthy {
 function BackToStrict() { }
 ```
 
+Because Nasty is all about righteous hacks, **filthy** mode is the default.
+
 ## Token Reference
 * AZ = upper case letters A to Z
 * az = lower case letters a to z
