@@ -106,3 +106,5 @@
   * Semicolons (`;`) also end groups.
 * Starts with `J"`
   * Inline JSON (converted to native types)
+* Starts with `X"`
+  * Inline XML (converted to native types)
