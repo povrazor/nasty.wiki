@@ -132,14 +132,19 @@
 ## Flex, Strings, Arrays and Objects
 * Each of these types has a header.
 * By default, each element of a header is padded to the word boundary. Elements are optional, as in many cases they can be inferred.
-  * InstanceOf or Size, Type, **Data**
+  * **InstanceOf** or **Size**, **Type** and **Flags**, **Data**
     * **Data** is the data itself. Pointers point to here.
-    * **Type** is the type 
+    * **Type** is the type (aiming for 6 bits, i.e. 0-63)
+    * **Flags** are details about a variable (can be larger, but aiming for 2 bits when packed)
     * **Size** if a String, Array, Binary, or Flex
     * **InstanceOf** if an Object. It's a pointer (or jump table entry) to something that represents the class this is an instance of (for polymorphism and RTTI).
   * Practically, you will never have both Size and an InstanceOf pointer.
   * Thus, the header by default is 8 bytes on a 32bit CPU, or 16 bytes on a 64bit CPU.
 * In `packed` mode, the data is packed together.
-  * **Type** takes up 8 bits
+  * **Type** and **Flags* take up 8 bits together
   * **Size** or **InstanceOf** takes up the remaining space (24 bits, 56 bits, 8 or 16 bits depending on needs). This does mean the max size is now smaller. And if there's not enough address space, InstanecOf will use the jump-table entry instead of a direct pointer.
   * Packed mode is only available when Compiled (ignored otherwise)
+  * Packed is a flag set internally on every variable, to know how to read the header.
+* The Jump Table
+  * An array of pointers to all parent classes.
+  * Every class takes up (minimum) 1 word of space. They will be padded if you have no static members.
