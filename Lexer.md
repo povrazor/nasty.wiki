@@ -108,3 +108,19 @@
   * Inline JSON (converted to native types)
 * Starts with `X"`
   * Inline XML (converted to native types)
+
+## Types (maybe)
+* `flex` - flexible variable (can change types)
+* `number` - System appropriate signed number type (s32,s64,etc). An alias.
+* `counter` - System appropriate unsigned size type (u32,u64,etc). An alias.
+* `real` - System appropriate floating point type (f32,f64,etc). An alias.
+* `u8, u16, u32, u64, u128` - unsigned integers
+* `s8, s16, s32, s64, s128` - signed integers
+* `f16, f32, f64` - floating point types
+* `vec1, vec2, vec3, vec4` - float vector (32)
+* `vec1d, vec2d, vec3d, vec4d` - double vector (64)
+* `vec1i, vec2i, vec3i, vec4i` - signed integer vector (32)
+* `vec1s, vec2s, vec3s, vec4s` - signed short vector (16)
+* `vec1b, vec2b, vec3b, vec4b` - signed byte vector (8)
+* `vec1l, vec2l, vec3l, vec4l` - signed long integer vector (64)
+* `vec1ui ... vec4ui, vec1us ... vec4us, vec1ub ... vec4ub, vec1ul ... vec4ul`
