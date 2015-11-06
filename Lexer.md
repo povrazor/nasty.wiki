@@ -49,6 +49,8 @@
 * ```while```
 * ```for```
 * ```for_each``` (or maybe ```for each```)
+  * ```for_each (var as "dogs","cats") printf(var+NEWLINE);```
+  * does ```each``` become a magic function too? (calls prior function on stack once per item in the ```each``` list?)
 
 ## Tokens
 * Starts with AZaz
