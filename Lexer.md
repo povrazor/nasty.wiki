@@ -1,3 +1,27 @@
+**Nasty** is designed to be as flexible and fluid as a language like JavaScript, yet be capable of writing high performance cycle predictable code, and fully utilizing every feature of a processor.
+
+Nasty code can be written in 2 modes:
+* **strict nasty** - Portable mode. 
+* **filthy nasty** - 
+
+Modes are selected 
+
+```
+use strict;
+
+function StrictFunction() {
+    printf "this is strict";
+}
+
+filthy {
+    function FilthyFunction() {
+        printf "this is filthy!!!";
+    }
+};
+
+function BackToStrict() { }
+```
+
 ## Token Reference
 * AZ = upper case letters A to Z
 * az = lower case letters a to z
@@ -30,6 +54,9 @@
     * ```function if(null,expression,action)```
 * Optional brackets (comma is the grouping/list-making operator)
   * ```printf hello;```
+* Advanced Bit Operations
+  * Rotate `|>> <<|`
+  * Saturate `>>| |<<`
 
 ## Reserved Words
 * ```function``` (also a type)
