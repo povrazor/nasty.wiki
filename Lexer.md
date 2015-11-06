@@ -104,5 +104,5 @@
 * Comma (`,`) is the grouping operator. 
   * Group scope is constrained to Brackets (`()`)
   * Semicolons (`;`) also end groups.
-* Starts with `J{` or `J[`
-  * Inline JSON
+* Starts with `J"`
+  * Inline JSON (converted to native types)
