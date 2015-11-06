@@ -35,6 +35,9 @@
 * alias (typedef)
 * if (branch)
   * ```true ? a : b``` (expression shorthand)
+* return
+* return_if
+  * ```return_if (true) 0;```
 
 ## Tokens
 * Starts with AZaz
