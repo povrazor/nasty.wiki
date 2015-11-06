@@ -27,6 +27,16 @@
   * ```if (true) do_something();```
     * ```function if(null,expression,action)```
 
+## Reserved Words
+* function (also a type)
+  * ```f{}``` (void function shorthand)
+  * ```f{return "death";}``` (implicit return type)
+  * ```f{(number a, number b) return a+b;}``` 
+* alias (typedef)
+* if
+
+## Reserved
+
 ## Tokens
 * Starts with AZaz
   * any combination of AZaz09_
