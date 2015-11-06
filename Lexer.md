@@ -5,7 +5,7 @@
 * _ = underscore
 * symbol = !%^&|*/+-=<>?
 * brace = ()[]{}
-* special = .:
+* special = .:,
 * whitespace = space, tab
 * newline = cr, lf
 * line end = ;
@@ -26,6 +26,8 @@
   * ```v = a DOT b;```
   * ```if (true) do_something();```
     * ```function if(null,expression,action)```
+* Optional brackets (comma is the grouping/list-making operator)
+  * ```printf hello;```
 
 ## Reserved Words
 * ```function``` (also a type)
