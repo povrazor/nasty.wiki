@@ -118,9 +118,9 @@
 * `number` - System appropriate signed number type (s32,s64,etc). An alias.
 * `counter` - System appropriate unsigned size type (u32,u64,etc). An alias.
 * `real` - System appropriate floating point type (f32,f64,etc). An alias.
-* `u8, u16, u32, u64, u128` - unsigned integers
-* `s8, s16, s32, s64, s128` - signed integers
-* `f16, f32, f64` - floating point types
+* `u8, u16, u32, u64, u128, u256` - unsigned integers
+* `s8, s16, s32, s64, s128, s256` - signed integers
+* `f16, f32, f64, f128` - floating point types
 * `vec1, vec2, vec3, vec4` - float vector (32)
 * `vec1d, vec2d, vec3d, vec4d` - double vector (64)
 * `vec1i, vec2i, vec3i, vec4i` - signed integer vector (32)
