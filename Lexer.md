@@ -6,7 +6,7 @@ Nasty code can be written in 2 modes:
 
 You can freely switch modes by using the `use` keyword, or by creating blocks.
 
-```
+```c++
 use strict;
 
 function StrictFunction() {
