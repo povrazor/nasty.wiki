@@ -22,6 +22,7 @@
   * ```function +(number lhs, number rhs) : number```
 * Operators can be complex
   * ```if ( a !! b ) c = a <?> b;```
+  * ```for_each( var as 10...20 ) printf(var);```
 * Operators can be strings
   * ```v = a DOT b;```
   * ```if (true) do_something();```
@@ -90,3 +91,4 @@
   * W3C Time format (subset of the ISO 8601 spec)
 * Starts with ```"``` (string)
   * UTF-8 (source code must be in ASCII format. Only strings and comments can contain UTF-8)
+* Single dot (.) and Single colon (:) are not the same thing as `..` or `::`
