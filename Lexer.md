@@ -56,6 +56,7 @@
   * ```for_each (var as "dogs","cats") printf(var+NEWLINE);```
     * does ```each``` become a magic function too? (calls prior function on stack once per item in the ```each``` list?)
     * or is `each` itself the `for_each` command, and for is simply thrown away?
+* `clone`
 
 ## Tokens
 * Starts with ```AZaz_```
@@ -134,9 +135,12 @@
 * `thread`
 * `binary` - Raw Binary optimal type
 * `array, array_aos, array_soa` - Arrays, and how the data is packed (default = aos)
-* `object, instance`
+* (NOTE: May need something for bit-planes)
+* (NOTE: May want to consider an aoa or sos as an optimization)
+* `class, instance` - rigid polymorphic behavior
+* `object` - key,value store
 
-## Flex, Strings, Arrays and Objects
+## Flex, Strings, Arrays and Classes
 * Each of these types has a header.
 * By default, each element of a header is padded to the word boundary. Elements are optional, as in many cases they can be inferred.
   * **InstanceOf** or **Size**, **Type** and **Flags**, **Data**
