@@ -144,7 +144,7 @@
   * **Type** and **Flags* take up 8 bits together
   * **Size** or **InstanceOf** takes up the remaining space (24 bits, 56 bits, 8 or 16 bits depending on needs). This does mean the max size is now smaller. And if there's not enough address space, InstanecOf will use the jump-table entry instead of a direct pointer.
   * Packed mode is only available when Compiled (ignored otherwise)
-  * Packed is a flag set internally on every variable, to know how to read the header.
+  * Packed is a **flag** set internally on every variable (bit 7), to know how to read the header.
 * The Jump Table
   * An array of pointers to all parent classes.
   * Every class takes up (minimum) 1 word of space. They will be padded if you have no static members.
