@@ -39,6 +39,10 @@
 * ```return```
 * ```return_if```
   * ```return_if (true) 0;```
+* ```break```
+* ```break_if```
+* ```continue```
+* ```continue_if```
 
 ## Tokens
 * Starts with AZaz
