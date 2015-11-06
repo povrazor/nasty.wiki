@@ -5,19 +5,30 @@
 * _ = underscore
 * symbol = !%^&|*/+-=<>?
 * brace = ()[]{}
-* dot = .
+* special = .:
 * whitespace = space, tab
 * newline = cr, lf
 * line end = ;
 * unusable = \
 * ?? = #$@
 
-No C++ style template operators (i.e. <>).
+## Goals
+* No C++ style template operators (i.e. <>).
+* Operators are implicit functions
+  * ```a + b;```
+  * ```+(a,b);```
+  * ```function +(number lhs, number rhs) : ```
+* Operators can be complex
+  * ```if ( a !! b ) c = a <?> b;```
+* Operators can be strings
+  * ```v = a DOT b;```
+  * ```if (true) do_something();```
+    * ```function if(null,expression,action)```
 
 ## Tokens
 * Starts with AZaz
   * any combination of AZaz09_
-  * ends with whitespace, newline, line end, symbol, brace, dot
+  * ends with whitespace, newline, line end, symbol, brace, special
 * Starts with ```09``` (numbers)
   * if ```0``` (zero)
     * if ```0x``` or ```0X``` (hex)
@@ -34,7 +45,7 @@ No C++ style template operators (i.e. <>).
       * dunno. Maybe some encoding that sets the explicit parts of a float (exponent, fraction)
   * else
     * any combination of ```09.``` -- ```3.145```
-  * ends with ```AZaz``` (sometimes), whitespace, newline, line end, symbol, brace, dot (sometimes)
+  * ends with ```AZaz``` (sometimes), whitespace, newline, line end, symbol, brace, special (sometimes)
 * Starts with ```'```
   * To numbers. Must fit type assigned.
     * ```'a'``` is 97 (0x63)
