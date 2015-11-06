@@ -41,7 +41,7 @@ Beyond the mode, Nasty targets fall in to one of 3 profiles:
 * **Shader** - No strings, no Header types, no GC. Automatic type is the `Real`.
 * **Retro** - 8 and 16 bit words, packed, no multiplication and division, no floats, no GC. Automatic type is `s8`.
 
-The **strict** mode of each profile is tailored to what's common between the targets in that group. While snippets of code may be re-usable across profiles, it's typical to think of each as separate.
+The **strict** mode of each profile is tailored to what's common between the targets in that group. While snippets of code may be re-usable across profiles, it's best to think of each profile as separate target.
 
 ## Token Reference
 * AZ = upper case letters A to Z
