@@ -132,6 +132,9 @@
 * `mat1, mat2, mat3, mat4` - floating point square matrix (32)
 * `mat1d, mat2d, mat3d, mat4d` - floating point square matrix (64)
 * `thread`
+* `binary` - Raw Binary optimal type
+* `array, array_aos, array_soa` - Arrays, and how the data is packed (default = aos)
+* `object, instance`
 
 ## Flex, Strings, Arrays and Objects
 * Each of these types has a header.
